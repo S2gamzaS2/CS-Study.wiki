@@ -1,4 +1,4 @@
-## 📆 1st week (2024-10-31 ~ 2024-11-6)
+## 📆 1st week (2024-10-31 ~ 2024-11-06)
 |  | 주제 |
 | -------- | -------- |
 | 김현탁 | [네트워크] TCPvsUDP <br> [운영체제] 메모리 계층 |
@@ -8,15 +8,15 @@
 | 박희범 | [네트워크] HTTP & HTTPS <br> [운영체제] 인터럽트(Interrupt) |
 | 백정현 | [네트워크] TCP 3 way handshake & 4 way handshake <br> [운영체제] CPU 스케줄링 |
 
-## 📆 2st week (2024- ~ 2024-)
+## 📆 2st week (2024-11-29 ~ 2024-12-05)
 |  | 주제 |
 | -------- | -------- |
-| 김현탁 |  |
-| 문혜정 |  |
-| 박소해 |  |
-| 박혜원 |  |
-| 박희범 |  |
-| 백정현 |  |
+| 김현탁 | [네트워크] Blocking & Non-Blocking I/O <br> [운영체제] PCB와 Context Switching |
+| 문혜정 | [네트워크] Blocking,Non-blocking & Synchronous,Asynchronous <br> [운영체제] 주소 변환(Address Translation) |
+| 박소해 | [네트워크] 로드 밸런싱(Load Balancing) <br> [운영체제] 주소 공간과 가상 메모리(Address Space, Virtual Memory) |
+| 박혜원 | [운영체제] 세그먼테이션(Segmentation) <br> [운영체제] 페이징(Paging) |
+| 박희범 | [운영체제] Paging : Smaller Table <br> [운영체제] 동기화(스핀락, 세마포어, 뮤텍스) |
+| 백정현 | [운영체제] 가상메모리와 요구 페이징, 페이지 교체 <br> [운영체제] TLB(Translation Lookaside Buffers) |
 
 ## 📆 3st week (2024- ~ 2024-)
 |  | 주제 |
