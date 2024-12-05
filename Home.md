@@ -18,15 +18,15 @@
 | 박희범 | [운영체제] Paging : Smaller Table <br> [운영체제] 동기화(스핀락, 세마포어, 뮤텍스) |
 | 백정현 | [운영체제] 가상메모리와 요구 페이징, 페이지 교체 <br> [운영체제] TLB(Translation Lookaside Buffers) |
 
-## 📆 3rd week (2024- ~ 2024-)
+## 📆 3rd week (2024-12-06 ~ 2024-12-12)
 |  | 주제 |
 | -------- | -------- |
-| 김현탁 |  |
-| 문혜정 |  |
-| 박소해 |  |
-| 박혜원 |  |
-| 박희범 |  |
-| 백정현 |  |
+| 김현탁 | [DB] 키(Key) <br> [DB] SQL - JOIN |
+| 문혜정 | [DB] SQL Injection <br> [DB] SQL vs NoSQL |
+| 박소해 | [DB] 이상(Anomaly) <br> [DB] 정규화 |
+| 박혜원 | [운영체제] 교착상태(DeadLock) <br> [DB] 인덱스(INDEX) |
+| 박희범 | [운영체제] 멀티프로세스, 스레드와 멀티스레딩 <br> [DB] 저장 프로시저(Stored PROCEDURE) |
+| 백정현 | [DB] 트랜잭션(Transaction) <br> [DB] 트랜잭션 격리 수준(Transaction Isolation Level) |
 
 ## 📆 4th week (2024- ~ 2024-)
 |  | 주제 |
