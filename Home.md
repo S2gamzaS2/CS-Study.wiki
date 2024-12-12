@@ -31,9 +31,9 @@
 ## 📆 4th week (2024-12-13 ~ 2024-12-19)
 |  | 주제 |
 | -------- | -------- |
-| 김현탁 | [DB] SQL - JOIN <br> [JAVA] 컴파일 과정 |
-| 문혜정 | [JAVA] String Immutable(String constant pool, "a" vs new String("a")) <br> [JAVA] Error vs Exception |
-| 박소해 | [DB] 레디스(Redis) <br> [JAVA] JVM 메모리 구조 |
-| 박혜원 | [JAVA] Call by Value vs Call by Reference <br> [JAVA] Auto Boxing & UnBoxing |
-| 박희범 | [JAVA] 다양한 GC(parellel, g1gc 등) <br> [JAVA] 자바 메모리관리(Xms, Xmx) |
-| 백정현 | [JAVA] 객체지향(상속, 다형성, 캡슐화 등) <br> [JAVA] JRE, JDK, JVM의 구분 |
+| 김현탁 | [DB] SQL - JOIN <br> [Java] 컴파일 과정 |
+| 문혜정 | [Java] String Immutable(String constant pool, "a" vs new String("a")) <br> [Java] Error vs Exception |
+| 박소해 | [DB] 레디스(Redis) <br> [Java] JVM 메모리 구조 |
+| 박혜원 | [Java] Call by Value vs Call by Reference <br> [Java] Auto Boxing & UnBoxing |
+| 박희범 | [Java] 다양한 GC(parellel, g1gc 등) <br> [Java] 자바 메모리관리(Xms, Xmx) |
+| 백정현 | [Java] 객체지향(상속, 다형성, 캡슐화 등) <br> [Java] JRE, JDK, JVM의 구분 |
