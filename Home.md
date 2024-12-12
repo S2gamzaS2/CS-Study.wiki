@@ -28,12 +28,12 @@
 | 박희범 | [운영체제] 멀티프로세스, 스레드와 멀티스레딩 <br> [DB] 저장 프로시저(Stored PROCEDURE) |
 | 백정현 | [DB] 트랜잭션(Transaction) <br> [DB] 트랜잭션 격리 수준(Transaction Isolation Level) |
 
-## 📆 4th week (2024- ~ 2024-)
+## 📆 4th week (2024-12-13 ~ 2024-12-19)
 |  | 주제 |
 | -------- | -------- |
-| 김현탁 |  |
-| 문혜정 |  |
-| 박소해 |  |
-| 박혜원 |  |
-| 박희범 |  |
-| 백정현 |  |
+| 김현탁 | [DB] SQL - JOIN <br> [JAVA] 컴파일 과정 |
+| 문혜정 | [JAVA] String Immutable(String constant pool, "a" vs new String("a")) <br> [JAVA] Error vs Exception |
+| 박소해 | [DB] 레디스(Redis) <br> [JAVA] JVM 메모리 구조 |
+| 박혜원 | [JAVA] Call by Value vs Call by Reference <br> [JAVA] Auto Boxing & UnBoxing |
+| 박희범 | [JAVA] 다양한 GC(parellel, g1gc 등) <br> [JAVA] 자바 메모리관리(Xms, Xmx) |
+| 백정현 | [JAVA] 객체지향(상속, 다형성, 캡슐화 등) <br> [JAVA] JRE, JDK, JVM의 구분 |
