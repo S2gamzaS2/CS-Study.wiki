@@ -37,3 +37,13 @@
 | 박혜원 | [Java] Call by Value vs Call by Reference <br> [Java] Auto Boxing & UnBoxing |
 | 박희범 | [Java] 다양한 GC(parellel, g1gc 등) <br> [Java] 자바 메모리관리(Xms, Xmx) |
 | 백정현 | [Java] 객체지향(상속, 다형성, 캡슐화 등) <br> [Java] JRE, JDK, JVM의 구분 |
+
+## 📆 5th week (2024-12-20 ~ 2024-12-26)
+|  | 주제 |
+| -------- | -------- |
+| 김현탁 | [Java] Stream API <br> [Java] Generic |
+| 문혜정 | [Java] Checked vs UnChecked Exception <br> [Java] Default Method |
+| 박소해 | [Java] Collection Framework(List, Map, Set 등) <br> [Java] Abstract Class vs Interface(default method) |
+| 박혜원 | [Java] Java 8/Java 11/Java 17 <br> [Java] CountDownLatch & CyclicBarrier |
+| 박희범 | [Java] 비동기처리 문법 비교 <br> [Java] Reflection(Annotation) |
+| 백정현 | [Java] Lambda(+ Functional Interface) <br> [Java] HashMap |
