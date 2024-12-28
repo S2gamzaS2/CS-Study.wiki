@@ -48,7 +48,7 @@
 | 박희범 | [Java] 비동기처리 문법 비교 <br> [Java] Reflection(Annotation) |
 | 백정현 | [Java] Lambda(+ Functional Interface) <br> [Java] HashMap |
 
-## 📆 6th week (2024-12-27 ~ 2024-01-0)
+## 📆 6th week (2024-12-27 ~ 2024-01-09)
 |  | 주제 |
 | -------- | -------- |
 | 김현탁 | [Java] 웹 애플리케이션 이해 <br> [Java] Spring vs Spring Boot |
