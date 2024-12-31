@@ -52,7 +52,7 @@
 |  | 주제 |
 | -------- | -------- |
 | 김현탁 | [Java] 웹 애플리케이션 이해 <br> [Java] Spring vs Spring Boot |
-| 문혜정 | 🎉  |
+| 문혜정 | 🎉👏🎉👏🎉👏🎉👏🎉👏  |
 | 박소해 | [Java] PSA, IoC, AOP, POJO <br> [Java] Bean(Scope) |
 | 박혜원 | [Java] Servlet <br> [Java] JSP |
 | 박희범 | [Java] MVC 패턴 <br> [Java] Filter, Interceptor |
