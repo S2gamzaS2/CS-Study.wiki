@@ -52,8 +52,8 @@
 |  | 주제 |
 | -------- | -------- |
 | 김현탁 | [Java] 웹 애플리케이션 이해 <br> [Java] Spring vs Spring Boot |
-| 문혜정 | [Java] ApplicationContext <br> [Java] Bean(Scope) |
-| 박소해 | [Java] PSA, IoC, AOP, POJO <br> [Java] Web MVC 요청 처리 과정 |
+| 문혜정 | [Java]  <br>  |
+| 박소해 | [Java] PSA, IoC, AOP, POJO <br> [Java] Bean(Scope) |
 | 박혜원 | [Java] Servlet <br> [Java] JSP |
 | 박희범 | [Java] MVC 패턴 <br> [Java] Filter, Interceptor |
-| 백정현 | [Java] @Autowired 주입 방법별 차이(Field, Setter, Constructor Injection)) <br> [Java] @Controller vs @RestController |
+| 백정현 | [Java] ApplicationContext <br> [Java] @Autowired 주입 방법별 차이(Field, Setter, Constructor Injection) |
