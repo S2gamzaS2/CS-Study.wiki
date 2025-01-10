@@ -48,12 +48,22 @@
 | 박희범 | [Java] 비동기처리 문법 비교 <br> [Java] Reflection(Annotation) |
 | 백정현 | [Java] Lambda(+ Functional Interface) <br> [Java] HashMap |
 
-## 📆 6th week (2024-12-27 ~ 2024-01-09)
+## 📆 6th week (2024-12-27 ~ 2025-01-09)
 |  | 주제 |
 | -------- | -------- |
-| 김현탁 | [Java] 웹 애플리케이션 이해 <br> [Java] Spring vs Spring Boot |
+| 김현탁 | [Spring] 웹 애플리케이션 이해 <br> [Spring] Spring vs Spring Boot |
 | 문혜정 | 🎉👏🎉👏🎉👏🎉👏🎉👏  |
-| 박소해 | [Java] PSA, IoC, AOP, POJO <br> [Java] Bean(Scope) |
-| 박혜원 | [Java] Servlet <br> [Java] JSP |
-| 박희범 | [Java] MVC 패턴 <br> [Java] Filter, Interceptor |
-| 백정현 | [Java] ApplicationContext <br> [Java] @Autowired 주입 방법별 차이(Field, Setter, Constructor Injection) |
+| 박소해 | [Spring] PSA, IoC, AOP, POJO <br> [Spring] Bean(Scope) |
+| 박혜원 | [Spring] Servlet <br> [Spring] JSP |
+| 박희범 | [Spring] MVC 패턴 <br> [Spring] Filter, Interceptor |
+| 백정현 | [Spring] ApplicationContext <br> [Spring] @Autowired 주입 방법별 차이(Field, Setter, Constructor Injection) |
+
+## 📆 7th week (2025-01-10 ~ 2025-01-16)
+|  | 주제 |
+| -------- | -------- |
+| 김현탁 | [Spring] @Valid 사용해서 DTO 검증 <br> [JPA] n+1 문제 |
+| 문혜정 | 🎉👏🎉👏🎉👏🎉👏🎉👏  |
+| 박소해 | [Spring] Spring Security 개념, 인증 처리 과정, currentUser 정보 <br> [JPA] 영속성 컨텍스트(캐시, 동일성보장, 변경감지, 트랜잭션 지연) |
+| 박혜원 | [Spring] ViewResolver <br> [JPA] JPA와 Hibernate |
+| 박희범 | [Spring] Web MVC 요청 처리 과정(DispatcherServlet을 중심으로) <br> [JPA] 다대다 해결 전략 |
+| 백정현 | [Spring] @Controller vs @RestController <br> [JPA] Eager, Lazy Loading |
